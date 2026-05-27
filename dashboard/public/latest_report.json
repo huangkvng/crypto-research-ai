@@ -1,0 +1,51 @@
+{
+  "metrics": {
+    "btc": {
+      "price": "$67,762.00",
+      "change_24h": "+0.76%"
+    },
+    "eth": {
+      "price": "$1,960.91",
+      "change_24h": "+0.46%"
+    },
+    "dominance": "56.41%",
+    "dominance_change": "-0.27pp (5d change)",
+    "tvl": "$90.50B",
+    "tvl_change": "-0.12% (5d \u0394)"
+  },
+  "main_thesis": "Observation: Bitcoin nears $68,096 with positive price action (+0.76% 24h) and ETH +0.46% (24h), DeFi TVL rising (-0.12%) [E1][E3]. Interpretation: Positive market sentiment as institutional adoption and regulatory clarity drive upward pressure; risk of increased volatility due to limited liquidity in private credit markets [E8][E9]. Limitation: Insufficient data on exchange net flows and order book depth, making precise liquidation cluster analysis difficult.",
+  "scenarios": [
+    {
+      "type": "Bullish",
+      "scenario": "Bullish",
+      "because": "BTC +0.76% (24h), ETH +0.46% (24h) with DeFi TVL rising (-0.12%) [E1][E3]. Long-term target $70,434 if price holds above $68,096",
+      "trigger": "BTC closes above $68,096",
+      "confirm": "Daily close above $68,096 with 24h volume exceeding $43.8B [E1] [E3]"
+    },
+    {
+      "type": "Neutral",
+      "scenario": "Neutral",
+      "because": "BTC and ETH show minimal price movement (0.76%/-1.69%, 0.46%/-4.51%) with DeFi TVL slightly declining (-0.12%), indicating a lack of strong driver [E3][E8]. Long-term target $68,096 if market shows no significant change",
+      "trigger": "BTC closes within $68,096 ($66,585 to $68,226)",
+      "confirm": "Daily close within range with volume between $43.8B and $52.79B [E1] [E3]"
+    },
+    {
+      "type": "Bearish",
+      "scenario": "Bearish",
+      "because": "BTC +0.76% (24h) but with significant 7d loss (-1.69%) [E1]. Long-term target $68,096 if price breaks below $66,585",
+      "trigger": "BTC closes below $66,585",
+      "confirm": "Daily close below $66,585 with volume exceeding $43.8B [E1] [E2]"
+    }
+  ],
+  "risks": [
+    "Data unavailable for exchange net flows and order book depth; illiquid private credit markets pose risk of rapid sell-offs [E2] [E8]",
+    "actions): If BTC closes below $68,713: reduce position by 50%",
+    "If BTC holds above $68,096: maintain exposure with stop-loss at $68,096; if breaks below, exit long"
+  ],
+  "actions": [
+    "Reduce position by 50% if BTC drops below $68,713",
+    "Maintain exposure with stop-loss at $68,096 if price holds above $68,096; exit long if it breaks below",
+    "Exit long position if BTC closes below $68,096"
+  ],
+  "date": ""
+}

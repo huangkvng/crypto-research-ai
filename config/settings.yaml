@@ -1,0 +1,96 @@
+app:
+  timezone: "Asia/Ho_Chi_Minh"
+  lookback_hours: 24
+  output_language: "en"
+  focus_assets: ["BTC", "ETH"]
+  focus_top_n: 20
+  report_detail_level: "detailed"
+  evidence_min_sources: 2
+  prompt_max_chars: 6000
+  news_top_k: 5
+  llm_log_raw: true
+  llm_raw_dir: "data/cleaned"
+  llm_retry: 2
+  run_retry: 1
+  run_retry_sleep_seconds: 0
+  output_dir: "data/reports"
+  raw_dir: "data/raw"
+  cleaned_dir: "data/cleaned"
+  disclaimer: "This report is for informational purposes only and is not investment advice."
+
+llm:
+  provider: "http"   # stub | ollama | http
+  model: "deepseek-r1-distill-qwen-7b"
+  temperature: 0.1
+  http:
+    url: "http://127.0.0.1:1234/v1/chat/completions"
+    mode: "chat" # chat | completion
+    max_tokens: 2000
+    timeout_seconds: 180
+    strict_json: false
+    response_format:
+      type: "json_schema"
+      json_schema:
+        name: "daily_crypto_report"
+        strict: true
+        schema:
+          type: "object"
+          additionalProperties: false
+          properties:
+            main_thesis:
+              type: "string"
+            scenarios:
+              type: "array"
+              minItems: 3
+              maxItems: 3
+              items:
+                type: "object"
+                additionalProperties: false
+                properties:
+                  scenario:
+                    type: "string"
+                  because:
+                    type: "string"
+                  short_term:
+                    type: "string"
+                  long_term:
+                    type: "string"
+                  trigger:
+                    type: "string"
+                  confirm:
+                    type: "string"
+                  evidence_ids:
+                    type: "array"
+                    minItems: 2
+                    items:
+                      type: "string"
+                required:
+                  - "scenario"
+                  - "because"
+                  - "short_term"
+                  - "long_term"
+                  - "trigger"
+                  - "confirm"
+                  - "evidence_ids"
+            invalidation:
+              type: "string"
+            risks:
+              type: "array"
+              minItems: 3
+              maxItems: 3
+              items:
+                type: "string"
+            actions:
+              type: "array"
+              minItems: 3
+              maxItems: 3
+              items:
+                type: "string"
+          required:
+            - "main_thesis"
+            - "scenarios"
+            - "invalidation"
+            - "risks"
+            - "actions"
+    api_key_env: ""
+    headers: {}

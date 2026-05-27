@@ -1,0 +1,68 @@
+[
+  {
+    "source": "CoinGecko",
+    "trust": 0.9,
+    "data": [
+      {
+        "id": "bitcoin",
+        "symbol": "btc",
+        "name": "Bitcoin",
+        "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
+        "current_price": 65999,
+        "market_cap": 1323570958178,
+        "market_cap_rank": 1,
+        "fully_diluted_valuation": 1323570958178,
+        "total_volume": 50623990402,
+        "high_24h": 69877,
+        "low_24h": 65932,
+        "price_change_24h": -3341.5214702879457,
+        "price_change_percentage_24h": -4.81903,
+        "market_cap_change_24h": -64441714897.24829,
+        "market_cap_change_percentage_24h": -4.64273,
+        "circulating_supply": 19987693.0,
+        "total_supply": 19987693.0,
+        "max_supply": 21000000.0,
+        "ath": 126080,
+        "ath_change_percentage": -47.65331,
+        "ath_date": "2025-10-06T18:57:42.558Z",
+        "atl": 67.81,
+        "atl_change_percentage": 97230.22056,
+        "atl_date": "2013-07-06T00:00:00.000Z",
+        "roi": null,
+        "last_updated": "2026-02-11T16:50:52.019Z"
+      },
+      {
+        "id": "ethereum",
+        "symbol": "eth",
+        "name": "Ethereum",
+        "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
+        "current_price": 1913.02,
+        "market_cap": 231861869967,
+        "market_cap_rank": 2,
+        "fully_diluted_valuation": 231861869967,
+        "total_volume": 19703470942,
+        "high_24h": 2042.48,
+        "low_24h": 1911.96,
+        "price_change_24h": -110.12642999045352,
+        "price_change_percentage_24h": -5.44333,
+        "market_cap_change_24h": -13108533607.490448,
+        "market_cap_change_percentage_24h": -5.35107,
+        "circulating_supply": 120692569.8584684,
+        "total_supply": 120692569.8584684,
+        "max_supply": null,
+        "ath": 4946.05,
+        "ath_change_percentage": -61.32228,
+        "ath_date": "2025-08-24T19:21:03.333Z",
+        "atl": 0.432979,
+        "atl_change_percentage": 441727.34236,
+        "atl_date": "2015-10-20T00:00:00.000Z",
+        "roi": {
+          "times": 37.75845153639308,
+          "currency": "btc",
+          "percentage": 3775.845153639308
+        },
+        "last_updated": "2026-02-11T16:50:52.302Z"
+      }
+    ]
+  }
+]

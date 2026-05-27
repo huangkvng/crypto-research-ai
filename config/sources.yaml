@@ -1,0 +1,108 @@
+news:
+  - name: "CoinDesk"
+    type: "rss"
+    url: "https://www.coindesk.com/arc/outboundfeeds/rss/"
+    trust: 0.9
+  - name: "CNBC Finance"
+    type: "rss"
+    url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+    trust: 0.85
+  - name: "Federal Reserve Press Releases"
+    type: "rss"
+    url: "https://www.federalreserve.gov/feeds/press_all.xml"
+    trust: 0.9
+  - name: "Federal Reserve Speeches & Testimony"
+    type: "rss"
+    url: "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml"
+    trust: 0.85
+  - name: "BLS Principal Federal Economic Indicators"
+    type: "rss"
+    url: "https://www.bls.gov/feed/bls_latest.rss"
+    trust: 0.9
+  - name: "ECB Press Releases & Speeches"
+    type: "rss"
+    url: "https://www.ecb.europa.eu/rss/press.html"
+    trust: 0.85
+  - name: "Bank of England News"
+    type: "rss"
+    url: "https://www.bankofengland.co.uk/rss/news"
+    trust: 0.85
+  - name: "Bank of England Statistics"
+    type: "rss"
+    url: "https://www.bankofengland.co.uk/rss/statistics"
+    trust: 0.85
+  - name: "BIS Press Releases"
+    type: "rss"
+    url: "https://www.bis.org/rss/all_pressrels.rss"
+    trust: 0.85
+  - name: "CFTC Press Releases"
+    type: "rss"
+    url: "https://www.cftc.gov/RSS/rssgp.xml"
+    trust: 0.85
+  - name: "CFTC Enforcement"
+    type: "rss"
+    url: "https://www.cftc.gov/RSS/rssenf.xml"
+    trust: 0.85
+  - name: "Atlanta Fed GDPNow"
+    type: "rss"
+    url: "https://www.atlantafed.org/rss/GDPNow"
+    trust: 0.8
+  - name: "Chicago Fed Data Releases"
+    type: "rss"
+    url: "https://www.chicagofed.org/forms/rss/DataReleases"
+    trust: 0.8
+
+market:
+  - name: "CoinGecko"
+    type: "api"
+    url: "https://api.coingecko.com/api/v3/coins/markets"
+    trust: 0.9
+    params:
+      vs_currency: "usd"
+      ids: "bitcoin,ethereum"
+      order: "market_cap_desc"
+      per_page: 50
+      page: 1
+      sparkline: "false"
+      price_change_percentage: "7d"
+    headers:
+      x-cg-demo-api-key: "env:COINGECKO_API_KEY"
+    fields:
+      id: "id"
+      price: "current_price"
+      change_24h: "price_change_percentage_24h"
+      market_cap: "market_cap"
+  - name: "CoinGecko Global"
+    type: "api"
+    url: "https://api.coingecko.com/api/v3/global"
+    trust: 0.9
+    params: {}
+    headers:
+      x-cg-demo-api-key: "env:COINGECKO_API_KEY"
+  - name: "Binance Funding"
+    type: "api"
+    url: "https://fapi.binance.com/fapi/v1/premiumIndex"
+    trust: 0.95
+    params:
+      symbol: "BTCUSDT"
+  - name: "Binance OI"
+    type: "api"
+    url: "https://fapi.binance.com/fapi/v1/openInterest"
+    trust: 0.95
+    params:
+      symbol: "BTCUSDT"
+
+onchain:
+  - name: "DefiLlama"
+    type: "api"
+    url: "https://api.llama.fi/v2/chains"
+    trust: 0.8
+    params: {}
+    fields:
+      tvl: "tvl"
+      chain: "chain"
+  - name: "DefiLlama Stablecoins"
+    type: "api"
+    url: "https://stablecoins.llama.fi/stablecoincharts/all"
+    trust: 0.9
+    params: {}
